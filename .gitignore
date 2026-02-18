@@ -1,0 +1,32 @@
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+desktop.ini
+
+# Editor files
+*.swp
+*.swo
+*~
+.vscode/
+.idea/
+
+# Temporary files
+*.tmp
+*.bak
+*.log
+
+# Node modules (for future automation scripts)
+node_modules/
+
+# Environment files
+.env
+.env.local
+
+# Data source files (excluded from repo)
+*.xlsx
+*.csv
